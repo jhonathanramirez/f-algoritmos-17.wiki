@@ -20,8 +20,18 @@ DIA fue pensado como un sustituto para la aplicación comercial "Visio" para Win
 3) Composición 
 4) Asociación 
 5) Dependencia de uso
+### Para comenzar a trabajar con dia, es necesario seleccionar la paleta de componentes de UML, en el desplegable. Una vez hecho ésto, tendremos a nuestra disposición elementos para crear diagramas de clases, diagramas de secuencia y diagramas de casos de uso. Nótese que, al ser dia un programa de dibujo generalista, no distnigue entre estos tipos de diagramas, por lo que incluso se podrían mezclar estas entidades en uno solo (depende de nosotros el no hacerlo).
 ### Es fácil de usar ya que solo tenemos que seleccionar el tipo de diagrama que queremos hacer, y arrastrar los elementos al área de trabajo. 
 ### Podemos modificar las propiedades de nuestros elementos, con solo doble click en el mismo.
+## Creación del diagrama de clases
+### Para comenzar a dibujar clases, se pincha en el el cuadro de clase (el primero de la paleta), y se marca algún punto del área de dibujo. La clase aparecerá, con el nombre genérico de "clase".
+### Haciendo doble-clic sobre ella, obtenemos el cuadro de propiedades, en el que es posible seleccionar los atributos y los métodos.
+### En las pestañas de "atributos" y "operaciones", colocamos todo aquello (atributos y métodos) relativo a la clase. Es necesario especificar el nombre del atributo o método, su visibilidad, su tipo, y sus parámetros (en el caso del método), por separado. En esta pestaña principal, marcamos los características de la propia clase, como que sea abstracta (tal y como aparece en la siguiente figura).
+## Pasos para realizar un diagrama de clase
+* En un primer paso, creamos la clase Figura, marcada como abstracta.
+* El segundo paso consiste en crear el círculo, con sus atributos  y métodos.
+* Lo último que haremos será una clase que permitirá insertar nuevas figuras, para después listarlas. Supone una relación de asociación con la clase Figura, tal y como se indica en el diagrama.
+* Finalmente, el rectángulo, también con sus atributos y métodos. No debemos olvidar marcar el método de Figura como abstracto.
 ## Conclusiones
 ### En conclusión el diagrama de clases muestra la estructura del sistema modelado, las relaciones que existen entre las distintas clases y objetos del sistema, su estructura interna ademas que se concentran en los elementos del sistema de forma independiente del tiempo es decir muestran aspectos estáticos y no dinámicos.
 ## Recomendaciones
@@ -32,6 +42,7 @@ DIA fue pensado como un sustituto para la aplicación comercial "Visio" para Win
 ### https://www.youtube.com/watch?v=OnSxHAUsR4U
 ### https://www.taringa.net/posts/ciencia-educacion/10083069/Dia---creador-de-diagramas.html
 ### https://www.youtube.com/watch?v=ieeoTKt0YPs
+### http://jbgarcia.webs.uvigo.es/asignaturas/TO/usoDia/index.html
 
 
 
