@@ -13,3 +13,27 @@ Se invoca automáticamente cuando new crea un objeto de esa clase.
 
 Los constructores se declaran en el momento de definir la clase. Un constructor puede llamar a otro definido por medio de la palabra this
 
+## Características de los Constructores
+
+1. Un constructor, tiene el mismo nombre de la clase a la cual pertenece.
+
+2. No puede ser Heredado.
+
+3. No retorna ningún valor (Ni void), por lo cual no debe especificarse ningún tipo de dato.
+
+4. Debe declararse como public, sólo en casos realmente extraordinarios será de otro tipo. 
+
+### Concluciones
+
+Un Constructor  es una función, método, etc,  de las clases, la cual es llamada automáticamente cuando se crea un objeto de esa clase.
+
+Por ser métodos, los constructores también aceptan parámetros. Cuando en una clase no especificamos ningún tipo de constructor, el compilador añade uno público por omisión sin parámetros, el cual NO hace nada. 
+
+### Recomendaciones 
+a) Carecer de parámetros: que no sea necesario pasarle un parámetro o varios al objeto para inicializarse. Un constructor sin parámetros se denomina “constructor general”.
+
+b) Carecer de contenido. Por ejemplo, public Taxi () { } podría ser un constructor, vacío. En general un constructor no estará vacío, pero en algunos casos particulares puede estarlo. Si el constructor carece de contenido los campos se inicializan con valor nulo o, si son tipos definidos en otra clase, como se haya definido en el constructor de la otra clase. Excepto en casos controlados, evitaremos que existan constructores vacíos.
+
+### Anexos 
+http://programandoenjava.over-blog.es/article-32829724.html
+https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=496:como-crear-constructores-con-o-sin-parametros-inicializar-objetos-java-ejercicio-ejemplo-resuelto-cu00639b&catid=68&Itemid=188
